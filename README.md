@@ -4,7 +4,7 @@ A simple weather app that shows current conditions and a 5-day forecast for any 
 
 🔗 **Live demo:** https://ardraas.github.io/Weather-App/
 
-![Screenshot](screenshot.png)
+![![alt text](image.png)](screenshot.png)
 
 ## Features
 - Search any city worldwide
