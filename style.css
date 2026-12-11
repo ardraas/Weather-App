@@ -1,0 +1,48 @@
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+  font-family: "Segoe UI", sans-serif;
+  min-height: 100vh;
+  background: linear-gradient(135deg, #4facfe, #7b6cf6);
+  display: flex;
+  justify-content: center;
+  padding: 40px 16px;
+  color: #fff;
+}
+
+.app { width: 100%; max-width: 480px; text-align: center; }
+h1 { margin-bottom: 20px; }
+
+#search-form { display: flex; gap: 8px; margin-bottom: 16px; }
+#city-input {
+  flex: 1; padding: 12px 14px; border: none; border-radius: 10px; font-size: 1rem;
+}
+button {
+  padding: 12px 18px; border: none; border-radius: 10px;
+  background: #1e1e2f; color: #fff; font-size: 1rem; cursor: pointer;
+}
+button:hover { background: #33334d; }
+
+.message { min-height: 24px; margin-bottom: 12px; }
+
+.card {
+  background: rgba(255, 255, 255, 0.2);
+  backdrop-filter: blur(8px);
+  border-radius: 16px; padding: 24px; margin-bottom: 16px;
+}
+.icon { font-size: 4rem; }
+.temp { font-size: 3rem; font-weight: bold; }
+.details { display: flex; justify-content: space-around; margin-top: 16px; }
+
+.forecast { display: grid; grid-template-columns: repeat(5, 1fr); gap: 8px; }
+.day {
+  background: rgba(255, 255, 255, 0.2);
+  border-radius: 12px; padding: 12px 4px; font-size: 0.85rem;
+}
+.day .emoji { font-size: 1.6rem; margin: 6px 0; }
+
+.hidden { display: none; }
+
+@media (max-width: 420px) {
+  .forecast { grid-template-columns: repeat(3, 1fr); }
+}

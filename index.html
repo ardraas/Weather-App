@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Weather App</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="app">
+    <h1>🌤️ Weather App</h1>
+
+    <form id="search-form">
+      <input type="text" id="city-input" placeholder="Enter city name" required />
+      <button type="submit">Search</button>
+    </form>
+
+    <p id="message" class="message"></p>
+
+    <section id="current" class="card hidden">
+      <h2 id="city-name"></h2>
+      <div id="icon" class="icon"></div>
+      <p id="temp" class="temp"></p>
+      <p id="desc"></p>
+      <div class="details">
+        <div>💧 Humidity<br /><strong id="humidity"></strong></div>
+        <div>💨 Wind<br /><strong id="wind"></strong></div>
+      </div>
+    </section>
+
+    <section id="forecast" class="forecast hidden"></section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
